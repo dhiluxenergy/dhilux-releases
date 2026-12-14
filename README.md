@@ -39,17 +39,17 @@ dataloggers are kept.
 Each release lists the SHA-256 checksum of its installer. In PowerShell:
 
 ```powershell
-Get-FileHash .\DHILUX-Datalogger-Config-Setup-3.4.2.exe -Algorithm SHA256
+Get-FileHash .\DHILUX-Datalogger-Config-Setup-3.4.3.exe -Algorithm SHA256
 ```
 
 The result must match the checksum in the release notes.
 
-## What's new in 3.4.2
+## What's new in 3.4.3
 
-- Compact layout (new default): tighter spacing, slimmer bars and controls, and the pages use the full window width, so more fits on a laptop screen. Settings → Appearance → Density switches back to Comfortable.
-- Side bars you can arrange: drag the right edge of the menu to make it wider or narrower (drag it very narrow for icons only, double-click the edge for the standard width). In the AI assistant drag the edges of the conversation list and of the details panel, or hide the conversation list with the button at the top left of the chat.
-- AI assistant: the AI is called DHILUX AI everywhere – no e-mail address or model name in the chat (also in conversations saved before); the chat fills the window height and the header keeps the full IMEI when the side panels are open.
-- More free AI requests each day with the DHILUX Cloud AI (Google Gemini as the second engine): 150 per account, 25 as a guest.
+- Drag to resize on more pages: the side panels of Home, Modbus test, Config files and the device type editor (block list) get wider or narrower when you drag the gap between the columns. Every drag edge (menu, AI assistant, side panels) now shows a grip; double-click it for the standard width.
+- Many users at the same time: the DHILUX Cloud now counts only wrong passwords per network, so many people in one office or on one mobile network can log in together (tested with 45 logins at once). Repeated wrong passwords are still blocked per user name and per network.
+- No supplier names in the app: the remote access server is shown as the DHILUX Cloud remote access server.
+- DHILUX website: Settings → Updates and about → DHILUX website (https://dhiluxenergy.pages.dev) – product, software, downloads, documentation and contact.
 
 Earlier versions and their notes: [all releases](https://github.com/dhiluxenergy/dhilux-releases/releases).
 
