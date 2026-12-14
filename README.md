@@ -39,17 +39,17 @@ dataloggers are kept.
 Each release lists the SHA-256 checksum of its installer. In PowerShell:
 
 ```powershell
-Get-FileHash .\DHILUX-Datalogger-Config-Setup-3.4.4.exe -Algorithm SHA256
+Get-FileHash .\DHILUX-Datalogger-Config-Setup-3.4.5.exe -Algorithm SHA256
 ```
 
 The result must match the checksum in the release notes.
 
-## What's new in 3.4.4
+## What's new in 3.4.5
 
-- Custom CSV Format (HTTP POST): the CSV event format for HTTP POST servers now has this name everywhere (Servers, Data formats, documents); the format itself and existing configurations are unchanged.
-- AI assistant – "configure this all": upload a register file and ask to configure everything; the whole Device Database is built in one step from every register the datalogger can decode (more than 200 values become several device types such as "Apex 150" and "Apex 150 2"). Say how the device is connected (for example "RS485 slave ID 7") or press Add a field device to add the field devices.
-- AI assistant reads almost any file: PDF, Excel (.xlsx, .xls), Word (.docx, .doc), OpenDocument (.ods, .odt), CSV, text, HTML, JSON and XML register lists. Photos, screenshots and scanned PDFs of register tables are read by the DHILUX AI online.
-- The proposal card lists all registers of a large file in a scrolling table, with the device type of each register.
+- Undo and redo: every change in the editor can be undone with the Undo button in the top bar or Ctrl+Z and done again with Redo or Ctrl+Y – fields, device types, field devices, triggers, proposals of the AI assistant and Undo all changes (up to 100 steps; reading the datalogger or opening a file starts a new history).
+- Back: the arrow next to the menu button returns to the previous page; Backspace (outside text fields), Alt+← and the back button of the mouse do the same.
+- Device type editor: Backspace or Delete removes the selected register row, and Ctrl+Z / Ctrl+Y (or the new Undo and Redo buttons) undo and redo every change of the blocks and values. On Device database, Field devices, write names and Trigger set the Delete key deletes the selected row (it asks first, like the Delete button).
+- DHILUX on LinkedIn and Instagram: Settings → Updates and about. The drag handle of side panels now stays visible when a dialog scrolls.
 
 Earlier versions and their notes: [all releases](https://github.com/dhiluxenergy/dhilux-releases/releases).
 
