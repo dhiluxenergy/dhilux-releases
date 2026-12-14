@@ -39,17 +39,17 @@ dataloggers are kept.
 Each release lists the SHA-256 checksum of its installer. In PowerShell:
 
 ```powershell
-Get-FileHash .\DHILUX-Datalogger-Config-Setup-3.4.3.exe -Algorithm SHA256
+Get-FileHash .\DHILUX-Datalogger-Config-Setup-3.4.4.exe -Algorithm SHA256
 ```
 
 The result must match the checksum in the release notes.
 
-## What's new in 3.4.3
+## What's new in 3.4.4
 
-- Drag to resize on more pages: the side panels of Home, Modbus test, Config files and the device type editor (block list) get wider or narrower when you drag the gap between the columns. Every drag edge (menu, AI assistant, side panels) now shows a grip; double-click it for the standard width.
-- Many users at the same time: the DHILUX Cloud now counts only wrong passwords per network, so many people in one office or on one mobile network can log in together (tested with 45 logins at once). Repeated wrong passwords are still blocked per user name and per network.
-- No supplier names in the app: the remote access server is shown as the DHILUX Cloud remote access server.
-- DHILUX website: Settings → Updates and about → DHILUX website (https://dhiluxenergy.pages.dev) – product, software, downloads, documentation and contact.
+- Custom CSV Format (HTTP POST): the CSV event format for HTTP POST servers now has this name everywhere (Servers, Data formats, documents); the format itself and existing configurations are unchanged.
+- AI assistant – "configure this all": upload a register file and ask to configure everything; the whole Device Database is built in one step from every register the datalogger can decode (more than 200 values become several device types such as "Apex 150" and "Apex 150 2"). Say how the device is connected (for example "RS485 slave ID 7") or press Add a field device to add the field devices.
+- AI assistant reads almost any file: PDF, Excel (.xlsx, .xls), Word (.docx, .doc), OpenDocument (.ods, .odt), CSV, text, HTML, JSON and XML register lists. Photos, screenshots and scanned PDFs of register tables are read by the DHILUX AI online.
+- The proposal card lists all registers of a large file in a scrolling table, with the device type of each register.
 
 Earlier versions and their notes: [all releases](https://github.com/dhiluxenergy/dhilux-releases/releases).
 
@@ -58,10 +58,10 @@ Earlier versions and their notes: [all releases](https://github.com/dhiluxenergy
 | | |
 |---|---|
 | **Connect** | USB cable, the local network (with IP scanner), or remotely over the DHILUX Cloud - add a datalogger once with its IMEI. |
-| **Configure** | Communication (RS-485, Ethernet, Wi-Fi, 4G LTE), Servers 1-4 (HTTP/HTTPS, MQTT, TCP, FTP; JSON, CSV or CSV form POST), I/O, alerts and SMS, trigger set, system. |
+| **Configure** | Communication (RS-485, Ethernet, Wi-Fi, 4G LTE), Servers 1-4 (HTTP/HTTPS, MQTT, TCP, FTP; JSON, CSV or Custom CSV (HTTP POST)), I/O, alerts and SMS, trigger set, system. |
 | **Modbus** | Modbus test on RS-485 and Modbus TCP, device database in register blocks (Excel import / export), field device list. |
 | **Monitor** | Live status, log monitor, server log, stored data and SD card download, firmware updates. |
-| **DHILUX AI** | A chat assistant that reads register maps (PDF, Excel, CSV), prepares and tests configurations and writes them only after your confirmation. |
+| **DHILUX AI** | A chat assistant that reads register maps (PDF, Excel, Word, CSV, HTML, JSON, XML or a photo of the table), builds the device database ("configure this all"), tests configurations and writes them only after your confirmation. |
 
 <p align="center">
   <img src="assets/app-device-database.webp" alt="Device database" width="440">
