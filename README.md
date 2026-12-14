@@ -79,6 +79,8 @@ Earlier versions and their notes: [all releases](https://github.com/dhiluxenergy
 
 Write to **[dhilux.energy@gmail.com](mailto:dhilux.energy@gmail.com)** - please include the IMEI of the datalogger.
 
+Follow DHILUX on [LinkedIn](https://www.linkedin.com/in/dhilux-energy/) and [Instagram](https://www.instagram.com/dhilux.energy/).
+
 ---
 
-<sub>This repository publishes the signed Windows installers of DHILUX Datalogger Config. © DHILUX - Engineering tomorrow's energy.</sub>
+<sub>This repository publishes the signed Windows installers of DHILUX Datalogger Config only - the program's source code is private. © DHILUX - Engineering tomorrow's energy.</sub>
