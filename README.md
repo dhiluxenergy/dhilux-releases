@@ -39,17 +39,19 @@ dataloggers are kept.
 Each release lists the SHA-256 checksum of its installer. In PowerShell:
 
 ```powershell
-Get-FileHash .\DHILUX-Datalogger-Config-Setup-1.0.1.exe -Algorithm SHA256
+Get-FileHash .\DHILUX-Datalogger-Config-Setup-1.0.2.exe -Algorithm SHA256
 ```
 
 The result must match the checksum in the release notes.
 
-## What's new in 1.0.1
+## What's new in 1.0.2
 
-- Restart, firmware update and files written to the datalogger: the Connect button counts the seconds (Restarting... / Reconnecting... N s) and the app connects again by itself when the datalogger is back - also when the USB or network connection closed during the restart (at most 2 minutes; click the button to stop waiting). Unsaved changes in the editor stay.
-- Wi-Fi client (internet through a router or hotspot): the password box of Connect always starts empty and takes only the password of the chosen network; after joining, Communication -> Wi-Fi shows that network with its own password instead of the previous one.
+- AI assistant reads any file: PDF (also scanned), Excel, Word, RTF, PowerPoint, OpenDocument, CSV, HTML, JSON, XML, e-mails (.eml, .msg) with their attachments, ZIP archives (every file inside) and photos or screenshots of register tables; other files give the text inside them. Attach several files at once, drop them on the chat or paste a screenshot (Ctrl+V).
+- DHILUX AI document agents (online, free with your DHILUX login): the PDF reader reads the whole PDF - text, tables and scanned pages - 6 pages per request, 3 at a time; the picture reader and the text reader use Google Gemini first and the Cloudflare Workers AI models (Llama 4 Scout, GLM-4.7-Flash, Mistral Small) when it is busy.
+- The checker keeps only registers whose address and name are found again in your document (rows from pictures are marked), fills in data types, scales, units and word orders a table lacked, and the device profile adds the manufacturer, model and documented default baud rate, data format and slave ID - each with its quote from the document.
+- Read with DHILUX AI under a document report reads every register page again; answers for the same file are kept on this computer (no new requests).
 
-Version 1.0.0 was the first release; its notes are on the [releases page](https://github.com/dhiluxenergy/dhilux-releases/releases).
+Earlier versions (1.0.1, 1.0.0) and their notes are on the [releases page](https://github.com/dhiluxenergy/dhilux-releases/releases).
 
 ## What the program does
 
