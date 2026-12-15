@@ -39,17 +39,16 @@ dataloggers are kept.
 Each release lists the SHA-256 checksum of its installer. In PowerShell:
 
 ```powershell
-Get-FileHash .\DHILUX-Datalogger-Config-Setup-3.4.5.exe -Algorithm SHA256
+Get-FileHash .\DHILUX-Datalogger-Config-Setup-3.4.6.exe -Algorithm SHA256
 ```
 
 The result must match the checksum in the release notes.
 
-## What's new in 3.4.5
+## What's new in 3.4.6
 
-- Undo and redo: every change in the editor can be undone with the Undo button in the top bar or Ctrl+Z and done again with Redo or Ctrl+Y – fields, device types, field devices, triggers, proposals of the AI assistant and Undo all changes (up to 100 steps; reading the datalogger or opening a file starts a new history).
-- Back: the arrow next to the menu button returns to the previous page; Backspace (outside text fields), Alt+← and the back button of the mouse do the same.
-- Device type editor: Backspace or Delete removes the selected register row, and Ctrl+Z / Ctrl+Y (or the new Undo and Redo buttons) undo and redo every change of the blocks and values. On Device database, Field devices, write names and Trigger set the Delete key deletes the selected row (it asks first, like the Delete button).
-- DHILUX on LinkedIn and Instagram: Settings → Updates and about. The drag handle of side panels now stays visible when a dialog scrolls.
+- Log monitor → Data sent: every packet the datalogger sends to the servers on one line, like a server console – time IP-TX[bytes] server : packet – with the time and tag in pink and the packet in blue; hover a line for the server, kind, format and topic. New Data sent button next to the status commands; Save log keeps the same lines.
+- Guides with pictures: the User Guide now shows every page of the app with what you see and what to do, numbered pictures of the main window, the device type editor and the Log monitor; the Remote Access, AI Assistant and Data Format guides have pictures too.
+- Top bar: the buttons keep their size on smaller screens (the datalogger name gets shorter instead).
 
 Earlier versions and their notes: [all releases](https://github.com/dhiluxenergy/dhilux-releases/releases).
 
