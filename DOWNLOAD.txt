@@ -1,0 +1,6 @@
+DHILUX Datalogger Config - downloads
+
+This archive contains no program files and no source code.
+Download the Windows installer from the release page:
+https://github.com/dhiluxenergy/dhilux-releases/releases/latest
+or from the DHILUX website: https://dhiluxenergy.pages.dev
