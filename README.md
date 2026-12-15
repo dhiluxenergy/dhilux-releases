@@ -39,16 +39,16 @@ dataloggers are kept.
 Each release lists the SHA-256 checksum of its installer. In PowerShell:
 
 ```powershell
-Get-FileHash .\DHILUX-Datalogger-Config-Setup-3.4.6.exe -Algorithm SHA256
+Get-FileHash .\DHILUX-Datalogger-Config-Setup-3.4.7.exe -Algorithm SHA256
 ```
 
 The result must match the checksum in the release notes.
 
-## What's new in 3.4.6
+## What's new in 3.4.7
 
-- Log monitor → Data sent: every packet the datalogger sends to the servers on one line, like a server console – time IP-TX[bytes] server : packet – with the time and tag in pink and the packet in blue; hover a line for the server, kind, format and topic. New Data sent button next to the status commands; Save log keeps the same lines.
-- Guides with pictures: the User Guide now shows every page of the app with what you see and what to do, numbered pictures of the main window, the device type editor and the Log monitor; the Remote Access, AI Assistant and Data Format guides have pictures too.
-- Top bar: the buttons keep their size on smaller screens (the datalogger name gets shorter instead).
+- Live status: Ethernet now shows UP (green, with the speed), DOWN (red, no cable / no link) or OFF (switched off), straight from the datalogger’s link state; the same wording on Communication → Ethernet, in the network status command of the Log monitor and in the self check.
+- Log monitor → Data sent: each line now starts with TX[bytes] instead of IP-TX[bytes] – time TX[bytes] server : packet; Save log writes the same lines.
+- User Guide: Ethernet UP / DOWN / OFF explained on Live status; the Data sent pictures show the new lines.
 
 Earlier versions and their notes: [all releases](https://github.com/dhiluxenergy/dhilux-releases/releases).
 
