@@ -1,0 +1,3 @@
+# The automatic "Source code" archives of the releases contain only DOWNLOAD.txt (GitHub cannot hide those links).
+* export-ignore
+DOWNLOAD.txt -export-ignore
