@@ -39,19 +39,17 @@ dataloggers are kept.
 Each release lists the SHA-256 checksum of its installer. In PowerShell:
 
 ```powershell
-Get-FileHash .\DHILUX-Datalogger-Config-Setup-1.0.2.exe -Algorithm SHA256
+Get-FileHash .\DHILUX-Datalogger-Config-Setup-1.0.3.exe -Algorithm SHA256
 ```
 
 The result must match the checksum in the release notes.
 
-## What's new in 1.0.2
+## What's new in 1.0.3
 
-- AI assistant reads any file: PDF (also scanned), Excel, Word, RTF, PowerPoint, OpenDocument, CSV, HTML, JSON, XML, e-mails (.eml, .msg) with their attachments, ZIP archives (every file inside) and photos or screenshots of register tables; other files give the text inside them. Attach several files at once, drop them on the chat or paste a screenshot (Ctrl+V).
-- DHILUX AI document agents (online, free with your DHILUX login): the PDF reader reads the whole PDF - text, tables and scanned pages - 6 pages per request, 3 at a time; the picture reader and the text reader use Google Gemini first and the Cloudflare Workers AI models (Llama 4 Scout, GLM-4.7-Flash, Mistral Small) when it is busy.
-- The checker keeps only registers whose address and name are found again in your document (rows from pictures are marked), fills in data types, scales, units and word orders a table lacked, and the device profile adds the manufacturer, model and documented default baud rate, data format and slave ID - each with its quote from the document.
-- Read with DHILUX AI under a document report reads every register page again; answers for the same file are kept on this computer (no new requests).
+- AI assistant: upload -> check -> one click. Every file you upload with registers goes into one review card: a device type per file with every register - the address as written in the document and the address sent on the bus, function code, name, data type, word order, scale and unit (JSON keys on request). Rows the document does not fully state are marked; choose a missing function code or word order once for the whole file, change any cell, then press Save to Device Database (or type "save it").
+- Several files at once: each becomes its own device type (more than 200 values: several types), named after the model or the file; the category - energy meter, solar inverter, sensor - is recognised from the document, its file name or its register names. Undo under the answer, or Undo on the Device Database page, takes the saved types out again; Save and write to datalogger sends them after you confirm the list of changes.
 
-Earlier versions (1.0.1, 1.0.0) and their notes are on the [releases page](https://github.com/dhiluxenergy/dhilux-releases/releases).
+Earlier versions (1.0.2, 1.0.1, 1.0.0) and their notes are on the [releases page](https://github.com/dhiluxenergy/dhilux-releases/releases).
 
 ## What the program does
 
