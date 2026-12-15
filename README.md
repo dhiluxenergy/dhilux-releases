@@ -39,18 +39,19 @@ dataloggers are kept.
 Each release lists the SHA-256 checksum of its installer. In PowerShell:
 
 ```powershell
-Get-FileHash .\DHILUX-Datalogger-Config-Setup-3.4.7.exe -Algorithm SHA256
+Get-FileHash .\DHILUX-Datalogger-Config-Setup-1.0.0.exe -Algorithm SHA256
 ```
 
 The result must match the checksum in the release notes.
 
-## What's new in 3.4.7
+## What's new in 1.0.0
 
-- Live status: Ethernet now shows UP (green, with the speed), DOWN (red, no cable / no link) or OFF (switched off), straight from the datalogger’s link state; the same wording on Communication → Ethernet, in the network status command of the Log monitor and in the self check.
-- Log monitor → Data sent: each line now starts with TX[bytes] instead of IP-TX[bytes] – time TX[bytes] server : packet; Save log writes the same lines.
-- User Guide: Ethernet UP / DOWN / OFF explained on Live status; the Data sent pictures show the new lines.
-
-Earlier versions and their notes: [all releases](https://github.com/dhiluxenergy/dhilux-releases/releases).
+- First release of DHILUX Datalogger Config for the DLGW 4G LTE 1104 (datalogger firmware 1.0.0): connect by USB, over the local network or remotely through your DHILUX account - the same functions on every connection.
+- Configuration: communication (RS-485, Ethernet, Wi-Fi, 4G LTE), Servers 1-4 (HTTP/HTTPS, MQTT, TCP, FTP; JSON, CSV or Custom CSV), I/O, alerts and SMS, trigger set, system and the configuration files.
+- Modbus: Modbus test, the device database in register blocks with bit values inside a register, skip bits and skip registers, Excel import and export, and the field devices.
+- Live status with Ethernet UP / DOWN / OFF; Log monitor with status commands and Data sent (time TX[bytes] server : packet) - its poll interval only sets how often the screen reads data, nothing is written to the datalogger.
+- Restart and hardware reset show a seconds counter until the datalogger is back.
+- DHILUX AI assistant (online and offline), signed automatic updates, and guides with pictures of every page.
 
 ## What the program does
 
