@@ -39,19 +39,17 @@ dataloggers are kept.
 Each release lists the SHA-256 checksum of its installer. In PowerShell:
 
 ```powershell
-Get-FileHash .\DHILUX-Datalogger-Config-Setup-1.0.0.exe -Algorithm SHA256
+Get-FileHash .\DHILUX-Datalogger-Config-Setup-1.0.1.exe -Algorithm SHA256
 ```
 
 The result must match the checksum in the release notes.
 
-## What's new in 1.0.0
+## What's new in 1.0.1
 
-- First release of DHILUX Datalogger Config for the DLGW 4G LTE 1104 (datalogger firmware 1.0.0): connect by USB, over the local network or remotely through your DHILUX account - the same functions on every connection.
-- Configuration: communication (RS-485, Ethernet, Wi-Fi, 4G LTE), Servers 1-4 (HTTP/HTTPS, MQTT, TCP, FTP; JSON, CSV or Custom CSV), I/O, alerts and SMS, trigger set, system and the configuration files.
-- Modbus: Modbus test, the device database in register blocks with bit values inside a register, skip bits and skip registers, Excel import and export, and the field devices.
-- Live status with Ethernet UP / DOWN / OFF; Log monitor with status commands and Data sent (time TX[bytes] server : packet) - its poll interval only sets how often the screen reads data, nothing is written to the datalogger.
-- Restart and hardware reset show a seconds counter until the datalogger is back.
-- DHILUX AI assistant (online and offline), signed automatic updates, and guides with pictures of every page.
+- Restart, firmware update and files written to the datalogger: the Connect button counts the seconds (Restarting... / Reconnecting... N s) and the app connects again by itself when the datalogger is back - also when the USB or network connection closed during the restart (at most 2 minutes; click the button to stop waiting). Unsaved changes in the editor stay.
+- Wi-Fi client (internet through a router or hotspot): the password box of Connect always starts empty and takes only the password of the chosen network; after joining, Communication -> Wi-Fi shows that network with its own password instead of the previous one.
+
+Version 1.0.0 was the first release; its notes are on the [releases page](https://github.com/dhiluxenergy/dhilux-releases/releases).
 
 ## What the program does
 
