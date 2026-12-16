@@ -8,14 +8,14 @@
 <p align="center">
   <a href="https://github.com/dhiluxenergy/dhilux-releases/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/dhiluxenergy/dhilux-releases?label=latest&color=e2a93b"></a>
   <img alt="Windows 10 / 11" src="https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-0b0e10">
-  <a href="https://dhiluxenergy.pages.dev"><img alt="Website" src="https://img.shields.io/badge/website-dhiluxenergy.pages.dev-8cc63f"></a>
+  <a href="https://dhiluxofficial.pages.dev"><img alt="Website" src="https://img.shields.io/badge/website-dhiluxofficial.pages.dev-8cc63f"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/dhiluxenergy/dhilux-releases/releases/latest"><b>Download the latest installer</b></a> &nbsp;·&nbsp;
   <a href="https://dhilux.pages.dev"><b>Open the web app</b></a> &nbsp;·&nbsp;
-  <a href="https://dhiluxenergy.pages.dev"><b>DHILUX website</b></a> &nbsp;·&nbsp;
-  <a href="mailto:dhilux.energy@gmail.com"><b>Support</b></a>
+  <a href="https://dhiluxofficial.pages.dev"><b>DHILUX website</b></a> &nbsp;·&nbsp;
+  <a href="mailto:dhiluxofficial@gmail.com"><b>Support</b></a>
 </p>
 
 <p align="center">
@@ -39,18 +39,17 @@ dataloggers are kept.
 Each release lists the SHA-256 checksum of its installer. In PowerShell:
 
 ```powershell
-Get-FileHash .\DHILUX-Datalogger-Config-Setup-1.0.4.exe -Algorithm SHA256
+Get-FileHash .\DHILUX-Datalogger-Config-Setup-1.0.5.exe -Algorithm SHA256
 ```
 
 The result must match the checksum in the release notes.
 
-## What's new in 1.0.4
+## What's new in 1.0.5
 
-- AI assistant: the DHILUX AI fills in every register of your uploaded files with the columns of the Device Database - Reg (as in the document), Address, FC, Parameter name, Field type, Words, Byte order, Scale and Units - and you only tick the registers you need, then press Upload to Device Database.
-- Tick rows one by one, tick every row shown (or found) with the box in the header, or type in the chat: "select voltage, current and energy", "select 40001-40020", "select all", "unselect frequency". Unticked rows stay in the list, the list keeps its place while you tick and edit, and the whole list fits the chat.
+- DHILUX is now Dhilux everywhere: the Website, LinkedIn and Instagram buttons in Settings > Updates and about open the new addresses - [dhiluxofficial.pages.dev](https://dhiluxofficial.pages.dev), [linkedin.com/in/dhiluxofficial](https://www.linkedin.com/in/dhiluxofficial/) and [instagram.com/dhiluxofficial](https://www.instagram.com/dhiluxofficial/) (X, YouTube and Facebook: @dhiluxofficial).
+- Contact DHILUX at dhiluxofficial@gmail.com. The old website address forwards to the new one.
 
-Earlier versions (1.0.3, 1.0.2, 1.0.1, 1.0.0) and their notes are on the [releases page](https://github.com/dhiluxenergy/dhilux-releases/releases).
-
+Earlier versions (1.0.4, 1.0.3, 1.0.2, 1.0.1, 1.0.0) and their notes are on the [releases page](https://github.com/dhiluxenergy/dhilux-releases/releases).
 ## What the program does
 
 | | |
@@ -68,16 +67,16 @@ Earlier versions (1.0.3, 1.0.2, 1.0.1, 1.0.0) and their notes are on the [releas
 
 ## Documentation
 
-[User Guide](https://dhiluxenergy.pages.dev/docs/DHILUX-User-Guide.pdf) ·
-[Remote Access Guide](https://dhiluxenergy.pages.dev/docs/DHILUX-Remote-Access-Guide.pdf) ·
-[AI Assistant Guide](https://dhiluxenergy.pages.dev/docs/DHILUX-AI-Assistant-Guide.pdf) ·
-[Data Format Guide](https://dhiluxenergy.pages.dev/docs/DHILUX-Data-Format-Guide.pdf)
+[User Guide](https://dhiluxofficial.pages.dev/docs/DHILUX-User-Guide.pdf) ·
+[Remote Access Guide](https://dhiluxofficial.pages.dev/docs/DHILUX-Remote-Access-Guide.pdf) ·
+[AI Assistant Guide](https://dhiluxofficial.pages.dev/docs/DHILUX-AI-Assistant-Guide.pdf) ·
+[Data Format Guide](https://dhiluxofficial.pages.dev/docs/DHILUX-Data-Format-Guide.pdf)
 
 ## Support
 
-Write to **[dhilux.energy@gmail.com](mailto:dhilux.energy@gmail.com)** - please include the IMEI of the datalogger.
+Write to **[dhiluxofficial@gmail.com](mailto:dhiluxofficial@gmail.com)** - please include the IMEI of the datalogger.
 
-Follow DHILUX on [LinkedIn](https://www.linkedin.com/in/dhilux-energy/) and [Instagram](https://www.instagram.com/dhilux.energy/).
+Follow DHILUX on [LinkedIn](https://www.linkedin.com/in/dhiluxofficial/) and [Instagram](https://www.instagram.com/dhiluxofficial/).
 
 ---
 
