@@ -39,17 +39,17 @@ dataloggers are kept.
 Each release lists the SHA-256 checksum of its installer. In PowerShell:
 
 ```powershell
-Get-FileHash .\DHILUX-Datalogger-Config-Setup-1.0.3.exe -Algorithm SHA256
+Get-FileHash .\DHILUX-Datalogger-Config-Setup-1.0.4.exe -Algorithm SHA256
 ```
 
 The result must match the checksum in the release notes.
 
-## What's new in 1.0.3
+## What's new in 1.0.4
 
-- AI assistant: upload -> check -> one click. Every file you upload with registers goes into one review card: a device type per file with every register - the address as written in the document and the address sent on the bus, function code, name, data type, word order, scale and unit (JSON keys on request). Rows the document does not fully state are marked; choose a missing function code or word order once for the whole file, change any cell, then press Save to Device Database (or type "save it").
-- Several files at once: each becomes its own device type (more than 200 values: several types), named after the model or the file; the category - energy meter, solar inverter, sensor - is recognised from the document, its file name or its register names. Undo under the answer, or Undo on the Device Database page, takes the saved types out again; Save and write to datalogger sends them after you confirm the list of changes.
+- AI assistant: the DHILUX AI fills in every register of your uploaded files with the columns of the Device Database - Reg (as in the document), Address, FC, Parameter name, Field type, Words, Byte order, Scale and Units - and you only tick the registers you need, then press Upload to Device Database.
+- Tick rows one by one, tick every row shown (or found) with the box in the header, or type in the chat: "select voltage, current and energy", "select 40001-40020", "select all", "unselect frequency". Unticked rows stay in the list, the list keeps its place while you tick and edit, and the whole list fits the chat.
 
-Earlier versions (1.0.2, 1.0.1, 1.0.0) and their notes are on the [releases page](https://github.com/dhiluxenergy/dhilux-releases/releases).
+Earlier versions (1.0.3, 1.0.2, 1.0.1, 1.0.0) and their notes are on the [releases page](https://github.com/dhiluxenergy/dhilux-releases/releases).
 
 ## What the program does
 
