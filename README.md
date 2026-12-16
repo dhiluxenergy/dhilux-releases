@@ -6,13 +6,13 @@
 <p align="center"><b>Set up, test and monitor DHILUX DLGW 4G LTE 1104 dataloggers - on site or from anywhere.</b></p>
 
 <p align="center">
-  <a href="https://github.com/dhiluxenergy/dhilux-releases/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/dhiluxenergy/dhilux-releases?label=latest&color=e2a93b"></a>
+  <a href="https://github.com/dhiluxofficial/dhilux-releases/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/dhiluxofficial/dhilux-releases?label=latest&color=e2a93b"></a>
   <img alt="Windows 10 / 11" src="https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-0b0e10">
   <a href="https://dhiluxofficial.pages.dev"><img alt="Website" src="https://img.shields.io/badge/website-dhiluxofficial.pages.dev-8cc63f"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/dhiluxenergy/dhilux-releases/releases/latest"><b>Download the latest installer</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/dhiluxofficial/dhilux-releases/releases/latest"><b>Download the latest installer</b></a> &nbsp;·&nbsp;
   <a href="https://dhilux.pages.dev"><b>Open the web app</b></a> &nbsp;·&nbsp;
   <a href="https://dhiluxofficial.pages.dev"><b>DHILUX website</b></a> &nbsp;·&nbsp;
   <a href="mailto:dhiluxofficial@gmail.com"><b>Support</b></a>
@@ -24,7 +24,7 @@
 
 ## Download and install
 
-1. Open the **[latest release](https://github.com/dhiluxenergy/dhilux-releases/releases/latest)** and download
+1. Open the **[latest release](https://github.com/dhiluxofficial/dhilux-releases/releases/latest)** and download
    `DHILUX-Datalogger-Config-Setup-<version>.exe`.
 2. Run it - **no administrator rights** are needed (Windows 10 or 11, 64-bit).
 3. Log in with your DHILUX account (username and password). Your settings, dataloggers and device types are loaded on
@@ -49,7 +49,7 @@ The result must match the checksum in the release notes.
 - DHILUX is now Dhilux everywhere: the Website, LinkedIn and Instagram buttons in Settings > Updates and about open the new addresses - [dhiluxofficial.pages.dev](https://dhiluxofficial.pages.dev), [linkedin.com/in/dhiluxofficial](https://www.linkedin.com/in/dhiluxofficial/) and [instagram.com/dhiluxofficial](https://www.instagram.com/dhiluxofficial/) (X, YouTube and Facebook: @dhiluxofficial).
 - Contact DHILUX at dhiluxofficial@gmail.com. The old website address forwards to the new one.
 
-Earlier versions (1.0.4, 1.0.3, 1.0.2, 1.0.1, 1.0.0) and their notes are on the [releases page](https://github.com/dhiluxenergy/dhilux-releases/releases).
+Earlier versions (1.0.4, 1.0.3, 1.0.2, 1.0.1, 1.0.0) and their notes are on the [releases page](https://github.com/dhiluxofficial/dhilux-releases/releases).
 ## What the program does
 
 | | |
